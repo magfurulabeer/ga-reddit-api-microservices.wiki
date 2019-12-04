@@ -28,7 +28,7 @@
 
 ### ELK Stack
 
-[[https://github.com/magfurulabeer/ga-reddit-api-microservices/blob/assets/elk.png]]
+[[https://github.com/magfurulabeer/ga-reddit-api-microservices/blob/assets/logs.png]]
 
 <a name="e" />
 
