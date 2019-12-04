@@ -58,6 +58,6 @@ Students' app must:
 ## Where to Start with this Wiki?
 
 It depends on what you'd like to learn about first:
-* Check out [[Getting Started]] if you're trying to run the project
-* See [[Tech Stack]] if you're curious about the underlying technologies
-* Take a look at [[Design]] if you'd like to know how we architected the application
+* Check out [[1 Getting Started]] if you're trying to run the project
+* See [[4 Tech Stack]] if you're curious about the underlying technologies
+* Take a look at [[5 Design Decisions]] if you'd like to know how we architected the application
