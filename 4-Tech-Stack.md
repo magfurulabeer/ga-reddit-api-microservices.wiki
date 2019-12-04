@@ -1,5 +1,3 @@
-# 4 Tech Stack
-
 ## Development
 
 ## Testing
