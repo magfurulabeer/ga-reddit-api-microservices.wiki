@@ -2,8 +2,9 @@
 
 1. <a href="#a">Architecture</a>
 1. <a href="#b">Interservice Communications</a>
-1. <a href="#a">Jenkins</a>
-1. <a href="#b">ELK Stack</a>
+1. <a href="#c">Jenkins</a>
+1. <a href="#d">ELK Stack</a>
+1. <a href="#e">ERD</a>
 
 <a name="a" />
 
@@ -28,3 +29,9 @@
 ### ELK Stack
 
 [[https://github.com/magfurulabeer/ga-reddit-api-microservices/blob/assets/elk.png]]
+
+<a name="e" />
+
+### ERD
+
+[[https://github.com/magfurulabeer/ga-reddit-api-monolith/blob/master/erd-final.png]]
