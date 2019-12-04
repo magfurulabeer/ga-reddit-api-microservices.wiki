@@ -1,3 +1,5 @@
+[[https://github.com/magfurulabeer/ga-reddit-api-microservices/blob/assets/retro.jpg]]
+
 1. <a href="#success">Successes</a>
 1. <a href="#challenge">Challenges</a>
 1. <a href="#lesson">Lessons Learned</a>
