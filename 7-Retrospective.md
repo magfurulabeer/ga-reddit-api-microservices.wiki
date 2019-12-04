@@ -1,9 +1,15 @@
-# Retrospective
+1. <a href="#success">Successes</a>
+1. <a href="#challenge">Challenges</a>
+1. <a href="#lesson">Lessons Learned</a>
+
+<a name="success" />
 
 ## Successes
 
 ### Pair Programming
 > Our decision to focus highly on pair programming paid off dividends. We hit the ground running and managed to knock out 5-6 days worth of work in the first 3 days.
+
+<a name="challenge" />
 
 ## Challenges
 
@@ -33,5 +39,7 @@
 
 ### Flu Season
 > Having a sick member means less work done over the weekend, skipped days, and overall less productivity. 
+
+<a name="lesson" />
 
 ## Lessons Learned
