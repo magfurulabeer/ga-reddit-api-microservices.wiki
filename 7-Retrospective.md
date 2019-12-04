@@ -9,6 +9,16 @@
 ### Pair Programming
 > Our decision to focus highly on pair programming paid off dividends. We hit the ground running and managed to knock out 5-6 days worth of work in the first 3 days.
 
+### Easy Deployment
+> Deployment was quick work for us. It took a few hours. We opted not to use Docker which removed a significant portion of the complexity. It also took out the middle man and allowed PCF to autoconfigure its services which had a lot of the code working right out of the box.
+
+### Two Types of Interservice Communications
+> We managed to get Interservice Communications working with both Feign and RabbitMQ.
+
+### Surprising Development Speed
+> Despite Flu Season and missing many opportunities to work, we managed to push out features quickly.
+
+### Automatically Build Logs
 <a name="challenge" />
 
 ## Challenges
@@ -43,3 +53,6 @@
 <a name="lesson" />
 
 ## Lessons Learned
+
+### The Importance of Using The Right Dependency
+> We've had trouble with this multiple times where a dependency in our Pom.xml wasn't compatible with another or would break the app entirely. By the end of the project, we've become more cautious when adding new dependencies.
