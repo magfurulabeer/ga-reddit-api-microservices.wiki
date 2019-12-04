@@ -1,5 +1,3 @@
 # 6 API
 
-Swagger Images
-
-Text Version
+[[https://github.com/magfurulabeer/ga-reddit-api-microservices/blob/assets/users-swagger.png]]
