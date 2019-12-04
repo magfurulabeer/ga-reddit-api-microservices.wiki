@@ -2,7 +2,9 @@
 
 ## Planning
 For the bulk of the work for this project, we used pair programming. Due to hardware differences, some tools performed differently on our respective computers. Because of this, we divided implementing monitoring and documentation between the two of us.
+
 A large portion of the beginning of the project was devoted to design because the app involves many components and tools and we needed to ensure that they would all work together. Once the design was finalized, we implemented the broad structure of the application and ensured that we could consistently build the project with Docker. After this we worked on specific features, such as security and inter-service communication. 
+
 In the last half of the project, we added DevOps tools to make working on the project more efficient. This includes automatically building the services on Jenkins when changes are made and automatically generating logs for each build.
 
 ## Timeline
